@@ -35233,5 +35233,140 @@
   ],
   "late": false,
   "created_at": "2026-12-03T07:00:39+07:00"
+ },
+ {
+  "draw_id": "01598",
+  "draw_date": "2026-12-06",
+  "model": "random",
+  "ticket": [
+   8,
+   15,
+   24,
+   33,
+   40,
+   45
+  ],
+  "late": false,
+  "created_at": "2026-12-05T02:48:01+07:00"
+ },
+ {
+  "draw_id": "01598",
+  "draw_date": "2026-12-06",
+  "model": "hot_all",
+  "ticket": [
+   7,
+   10,
+   19,
+   24,
+   37,
+   44
+  ],
+  "late": false,
+  "created_at": "2026-12-05T02:48:01+07:00"
+ },
+ {
+  "draw_id": "01598",
+  "draw_date": "2026-12-06",
+  "model": "hot_100",
+  "ticket": [
+   6,
+   9,
+   15,
+   16,
+   31,
+   36
+  ],
+  "late": false,
+  "created_at": "2026-12-05T02:48:01+07:00"
+ },
+ {
+  "draw_id": "01598",
+  "draw_date": "2026-12-06",
+  "model": "hot_30",
+  "ticket": [
+   1,
+   2,
+   14,
+   20,
+   23,
+   40
+  ],
+  "late": false,
+  "created_at": "2026-12-05T02:48:01+07:00"
+ },
+ {
+  "draw_id": "01598",
+  "draw_date": "2026-12-06",
+  "model": "cold_100",
+  "ticket": [
+   5,
+   8,
+   19,
+   21,
+   34,
+   42
+  ],
+  "late": false,
+  "created_at": "2026-12-05T02:48:01+07:00"
+ },
+ {
+  "draw_id": "01598",
+  "draw_date": "2026-12-06",
+  "model": "markov",
+  "ticket": [
+   5,
+   10,
+   20,
+   23,
+   32,
+   44
+  ],
+  "late": false,
+  "created_at": "2026-12-05T02:48:01+07:00"
+ },
+ {
+  "draw_id": "01598",
+  "draw_date": "2026-12-06",
+  "model": "overdue",
+  "ticket": [
+   8,
+   9,
+   17,
+   21,
+   41,
+   42
+  ],
+  "late": false,
+  "created_at": "2026-12-05T02:48:01+07:00"
+ },
+ {
+  "draw_id": "01598",
+  "draw_date": "2026-12-06",
+  "model": "decay",
+  "ticket": [
+   16,
+   20,
+   22,
+   28,
+   31,
+   36
+  ],
+  "late": false,
+  "created_at": "2026-12-05T02:48:01+07:00"
+ },
+ {
+  "draw_id": "01598",
+  "draw_date": "2026-12-06",
+  "model": "balanced",
+  "ticket": [
+   10,
+   11,
+   22,
+   24,
+   31,
+   37
+  ],
+  "late": false,
+  "created_at": "2026-12-05T02:48:01+07:00"
  }
 ]
