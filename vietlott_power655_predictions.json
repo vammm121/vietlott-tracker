@@ -38734,5 +38734,149 @@
   "special": 37,
   "late": false,
   "created_at": "2026-12-19T22:55:37+07:00"
+ },
+ {
+  "draw_id": "01441",
+  "draw_date": "2026-12-24",
+  "model": "random",
+  "ticket": [
+   6,
+   29,
+   39,
+   40,
+   49,
+   55
+  ],
+  "special": 27,
+  "late": false,
+  "created_at": "2026-12-23T00:59:18+07:00"
+ },
+ {
+  "draw_id": "01441",
+  "draw_date": "2026-12-24",
+  "model": "hot_all",
+  "ticket": [
+   8,
+   22,
+   29,
+   34,
+   41,
+   51
+  ],
+  "special": 50,
+  "late": false,
+  "created_at": "2026-12-23T00:59:18+07:00"
+ },
+ {
+  "draw_id": "01441",
+  "draw_date": "2026-12-24",
+  "model": "hot_100",
+  "ticket": [
+   2,
+   5,
+   8,
+   11,
+   18,
+   39
+  ],
+  "special": 50,
+  "late": false,
+  "created_at": "2026-12-23T00:59:18+07:00"
+ },
+ {
+  "draw_id": "01441",
+  "draw_date": "2026-12-24",
+  "model": "hot_30",
+  "ticket": [
+   18,
+   20,
+   28,
+   34,
+   39,
+   44
+  ],
+  "special": 39,
+  "late": false,
+  "created_at": "2026-12-23T00:59:18+07:00"
+ },
+ {
+  "draw_id": "01441",
+  "draw_date": "2026-12-24",
+  "model": "cold_100",
+  "ticket": [
+   10,
+   12,
+   15,
+   26,
+   30,
+   35
+  ],
+  "special": 7,
+  "late": false,
+  "created_at": "2026-12-23T00:59:18+07:00"
+ },
+ {
+  "draw_id": "01441",
+  "draw_date": "2026-12-24",
+  "model": "markov",
+  "ticket": [
+   3,
+   7,
+   8,
+   22,
+   32,
+   41
+  ],
+  "special": 18,
+  "late": false,
+  "created_at": "2026-12-23T00:59:18+07:00"
+ },
+ {
+  "draw_id": "01441",
+  "draw_date": "2026-12-24",
+  "model": "overdue",
+  "ticket": [
+   22,
+   26,
+   30,
+   31,
+   32,
+   48
+  ],
+  "special": 18,
+  "late": false,
+  "created_at": "2026-12-23T00:59:18+07:00"
+ },
+ {
+  "draw_id": "01441",
+  "draw_date": "2026-12-24",
+  "model": "decay",
+  "ticket": [
+   8,
+   13,
+   22,
+   34,
+   39,
+   41
+  ],
+  "special": 45,
+  "late": false,
+  "created_at": "2026-12-23T00:59:18+07:00"
+ },
+ {
+  "draw_id": "01441",
+  "draw_date": "2026-12-24",
+  "model": "balanced",
+  "ticket": [
+   8,
+   22,
+   23,
+   29,
+   43,
+   48
+  ],
+  "special": 30,
+  "late": false,
+  "created_at": "2026-12-23T00:59:18+07:00"
  }
 ]
